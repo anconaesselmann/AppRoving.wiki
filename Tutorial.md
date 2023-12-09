@@ -1,3 +1,3 @@
 ## Integrating XcodeDebug into your project
 
-- Add XcodeDebug using SPM (Swift package manager)
+- Add [XcodeDebug](https://github.com/anconaesselmann/XcodeDebug) using SPM (Swift package manager)
