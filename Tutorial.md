@@ -1,3 +1,3 @@
-## Integrating XcodeDebug into your project
+## Integrating AppRoving into your project
 
-- Add [XcodeDebug](https://github.com/anconaesselmann/XcodeDebug) using SPM (Swift package manager)
+- Add [AppRoving](https://github.com/anconaesselmann/AppRoving) using SPM (Swift package manager)
