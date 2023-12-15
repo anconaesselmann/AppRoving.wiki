@@ -39,7 +39,7 @@ struct MyApp: App {
 }
 ```
 
-- Build your project. The path to import will print to the console. Press `􀆔` + `􀆞` + `G` in the [import](app-rover://import) dialogue to paste the directory. Alternatively drag your [devices](app-rover://finder?id=devices) directory into the main AppRover window to import and start monitoring all currently installed `iOS` / `ipadOS` / `tvOS` / `watchOS` simulators.
+- Build your project. The console will print a path to import into AppRover. Press `􀆔` + `􀆞` + `G` in the [import 􀈄](app-rover://import) dialogue to paste the directory. Alternatively drag your [devices](app-rover://finder?id=devices) directory into the main AppRover window to import and start monitoring all currently installed `iOS` / `ipadOS` / `tvOS` / `watchOS` simulators.
 - Read settings in your project:
 
 ```
