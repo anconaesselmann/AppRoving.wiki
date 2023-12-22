@@ -1,5 +1,9 @@
 # Getting started
 
+Play with the [demo app](app-rover-demo://open) to learn about controlling apps with AppRoving
+
+# Integrating with your own project
+
 - Add the [{spm_dependency_name}](https://github.com/anconaesselmann/AppRoving) dependency to your Xcode project
 - Create one or more Settings schema in your project
 
